@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.1</title>
+    <style>
+        body{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            color: whitesmoke;
+            font-weight: 600;
+        }
+        
+        html, body{
+            display: flex;
+            height: 100%;
+            margin: 0;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .small{
+            display: none;
+        }
+
+        .big {
+            display: inline;
+            background-color: rgb(55, 177, 22);
+            font-size: 24px;
+        }
+
+        @media(max-width: 350px){
+            .small{
+                display: inline;
+                background-color: rgb(188, 28, 28);
+                font-size: 16px;
+            }
+
+            .big{
+                display: none;
+            }
+        }
+
+        @media(max-height: 510px){
+            .small{
+                display: inline;
+                background-color: rgb(188, 28, 28);
+                font-size: 16px;
+            }
+
+            .big{
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="content">
+            <span class="small">I'm SMALL 😢</span>
+            <span class="big">I'm BIG 😱</span>
+        </div>
+    </div>
+</body>
+</html>
